@@ -125,7 +125,7 @@ section{scroll-margin-top:calc(var(--nav) + 12px)}
 .sub{color:var(--text-muted);max-width:64ch;margin-top:10px}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
 .rv.in{opacity:1;transform:none}
-/* баннеры: статичные, по порядку, без текста поверх */
+/* баннеры: статичные кадры, смена по порядку, без текста поверх */
 .banners{padding-top:clamp(14px,2vw,22px)}
 .ban-viewport{position:relative;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--border);
 box-shadow:var(--shadow-lg);background:var(--media-bg);aspect-ratio:16/9;min-height:220px}
@@ -159,7 +159,7 @@ box-shadow:var(--shadow-lg);background:var(--media-bg);aspect-ratio:16/9;min-hei
 font-family:"Manrope";font-weight:700;font-size:clamp(15px,1.8vw,20px);color:var(--text-muted);
 background:linear-gradient(150deg,var(--bg-accent),var(--bg-card) 60%,var(--accent-soft-bg))}
 .media.sq{aspect-ratio:4/3}
-.media.sq img{object-position:50% 40%}
+.media.sq img{object-position:50% 42%}
 /* about */
 .grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:32px}
 .ac{padding:24px;border-radius:var(--r-lg);background:var(--bg-card);border:1px solid var(--border);transition:.3s var(--ease)}
@@ -360,7 +360,7 @@ footer{border-top:1px solid var(--border);margin-top:24px}
 <div id="intro" hidden>
   <button class="intro-skip" id="skip">Пропустить</button>
   <div class="intro-in">
-    <div class="intro-tile" id="introTile"><img src="assets/brand/meelda-logo.jpg" alt="Meelda" onerror="this.parentElement.classList.add('empty');this.remove()"></div>
+    <div class="intro-tile"><img src="assets/brand/meelda-logo.jpg" alt="Meelda" onerror="this.parentElement.classList.add('empty');this.remove()"></div>
     <div class="intro-word" id="introWord"></div>
     <div class="intro-tag">Получайте больше</div>
     <div class="intro-bar"><i></i></div>
@@ -409,7 +409,7 @@ footer{border-top:1px solid var(--border);margin-top:24px}
 <main>
 <section id="banners" class="banners" aria-roledescription="карусель" aria-label="Баннеры Meelda">
   <div class="wrap">
-    <div class="ban-viewport" id="banViewport">
+    <div class="ban-viewport">
       <figure class="ban-slide is-on"><img src="assets/feature-site/hero-ecosystem.jpg" alt="Цифровая эволюция вашего заведения вместе с Meelda"></figure>
       <figure class="ban-slide"><img src="assets/feature-site/feature-site.jpg" alt="Преимущества вашего сайта"></figure>
       <figure class="ban-slide"><img src="assets/feature-site/feature-qr-menu.jpg" alt="Преимущества вашего QR-меню"></figure>
@@ -635,15 +635,22 @@ const rub=n=>fmt(n)+" ₽";
 const CHK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>';
 let tT;function toast(m){$("#toastMsg").textContent=m;$("#toast").classList.add("on");clearTimeout(tT);tT=setTimeout(()=>$("#toast").classList.remove("on"),2600);}
 
+/* Картинки: перебор расширений и имени без расширения; при промахе — плашка с путём */
 $$("img[data-srcs]").forEach(img=>{
-  const list=img.dataset.srcs.split("|").filter(Boolean);let i=0;
+  const list=[];
+  img.dataset.srcs.split("|").filter(Boolean).forEach(b=>{
+    ["",".jpg",".jpeg",".png",".webp"].forEach(x=>{const c=b+x;if(list.indexOf(c)<0)list.push(c);});
+  });
+  let i=0;
   img.addEventListener("error",()=>{i++;
     if(i<list.length){img.src=list[i];}
-    else{const box=img.closest(".media");if(box)box.classList.add("noimg");img.remove();}});
+    else{const box=img.closest(".media");
+      if(box){box.classList.add("noimg");box.setAttribute("data-label",box.getAttribute("data-label")+" · не найден: "+list[0]);}
+      img.remove();}});
   img.src=list[0];
 });
 
-/* карусель баннеров: статичные кадры, смена по порядку, без текста поверх */
+/* Карусель баннеров: статичные кадры, смена по порядку, без текста поверх */
 (function(){
   const slides=$$(".ban-slide"),dots=$("#banDots"),count=$("#banCount"),wrap=$("#banners");
   let i=0,timer=null,paused=false;
