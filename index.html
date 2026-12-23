@@ -1,4 +1,4 @@
-<!DOCT<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ru" data-theme="light">
 <head>
 <meta charset="UTF-8">
@@ -725,11 +725,10 @@ const ABOUT=[
 $("#aboutGrid").innerHTML=ABOUT.map(a=>'<div class="ac rv"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'+a.i+'</svg></div><h3>'+a.t+'</h3><p>'+a.d+'</p></div>').join("");
 
 $("#pgrid").innerHTML=PRODUCTS.map(p=>'<article class="pc rv">'+
- '<figure class="media sq" data-label="'+p.t+'"><img src="'+p.img.split("|")[0]+'" data-srcs="'+p.img+'" alt="'+p.t+' — стеклянная модель продукта"></figure>'+
+ '<figure class="media sq" data-label="'+p.t+'"><img data-srcs="'+p.img+'" alt="'+p.t+' — стеклянная модель продукта"></figure>'+
  '<div class="pc-b"><h3>'+p.t+'</h3><p class="sh">'+p.sh+'</p><ul>'+
  p.f.map(f=>'<li>'+CHK+'<span>'+f+'</span></li>').join("")+'</ul>'+
  '<a href="'+p.cta[0]+'" class="btn btn-o btn-sm" data-jump>'+p.cta[1]+'</a></div></article>').join("");
-$$("img[data-srcs]").forEach(imgSet);
 
 function renderTariffs(){
   $("#tgrid").innerHTML=PRICING.tariffs.map(t=>{
