@@ -345,274 +345,260 @@ footer{border-top:1px solid var(--border);margin-top:24px}
 </style>
 </head>
 <body>
-
 <div id="intro" hidden>
-  <button class="intro-skip" id="skip">Пропустить</button>
-  <div class="intro-in">
-    <div class="intro-tile"><img src="assets/brand/meelda-logo.jpg" alt="Meelda" onerror="this.parentElement.classList.add('empty');this.remove()"></div>
-    <div class="intro-word" id="introWord"></div>
-    <div class="intro-tag">Получайте больше</div>
-    <div class="intro-bar"><i></i></div>
-  </div>
+<button class="intro-skip" id="skip">Пропустить</button>
+<div class="intro-in">
+<div class="intro-tile"><img src="assets/brand/meelda-logo.jpg" alt="Meelda" onerror="this.parentElement.classList.add('empty');this.remove()"></div>
+<div class="intro-word" id="introWord"></div>
+<div class="intro-tag">Получайте больше</div>
+<div class="intro-bar"><i></i></div>
 </div>
-
+</div>
 <div id="bar"></div>
 <div id="bgfx"><b id="b1"></b><b id="b2"></b><b id="b3"></b></div>
 <div id="grain"></div>
-
 <header>
-  <div class="hd">
-    <a href="#banners" class="logo" data-jump>
-      <span class="logo-tile"><img src="assets/brand/meelda-logo.jpg" alt="" onerror="this.parentElement.classList.add('empty');this.remove()"></span><b>Meelda</b>
-    </a>
-    <nav class="links" id="links">
-      <a href="#about" data-jump>О нас</a>
-      <a href="#popular" data-jump>Популярное</a>
-      <a href="#tariffs" data-jump>Тарифы</a>
-      <a href="#calculator" data-jump>Калькулятор</a>
-      <a href="#founder" data-jump>Основатель</a>
-      <a href="#order" data-jump>Подбор</a>
-    </nav>
-    <div class="hd-act">
-      <button class="ib" id="replay" title="Показать заставку" aria-label="Показать заставку">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="17" height="17"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
-      </button>
-      <button class="ib" id="theme" aria-label="Сменить тему"></button>
-      <a href="#order" class="btn btn-d btn-sm" data-jump>Оставить заявку</a>
-      <button class="ib burger" id="burger" aria-label="Меню" aria-expanded="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" width="18" height="18"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-      </button>
-    </div>
-  </div>
+<div class="hd">
+<a href="#banners" class="logo" data-jump>
+<span class="logo-tile"><img src="assets/brand/meelda-logo.jpg" alt="" onerror="this.parentElement.classList.add('empty');this.remove()"></span><b>Meelda</b>
+</a>
+<nav class="links" id="links">
+<a href="#about" data-jump>О нас</a>
+<a href="#popular" data-jump>Популярное</a>
+<a href="#tariffs" data-jump>Тарифы</a>
+<a href="#calculator" data-jump>Калькулятор</a>
+<a href="#founder" data-jump>Основатель</a>
+<a href="#order" data-jump>Подбор</a>
+</nav>
+<div class="hd-act">
+<button class="ib" id="replay" title="Показать заставку" aria-label="Показать заставку">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="17" height="17"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+</button>
+<button class="ib" id="theme" aria-label="Сменить тему"></button>
+<a href="#order" class="btn btn-d btn-sm" data-jump>Оставить заявку</a>
+<button class="ib burger" id="burger" aria-label="Меню" aria-expanded="false">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" width="18" height="18"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+</button>
+</div>
+</div>
 </header>
 <div id="mob">
-  <a href="#about" data-jump>О нас <i>01</i></a>
-  <a href="#popular" data-jump>Популярное <i>02</i></a>
-  <a href="#pilot" data-jump>Пилот <i>03</i></a>
-  <a href="#tariffs" data-jump>Тарифы <i>04</i></a>
-  <a href="#calculator" data-jump>Калькулятор <i>05</i></a>
-  <a href="#founder" data-jump>Основатель <i>06</i></a>
-  <a href="#order" class="btn btn-d" data-jump>Оставить заявку</a>
+<a href="#about" data-jump>О нас <i>01</i></a>
+<a href="#popular" data-jump>Популярное <i>02</i></a>
+<a href="#pilot" data-jump>Пилот <i>03</i></a>
+<a href="#tariffs" data-jump>Тарифы <i>04</i></a>
+<a href="#calculator" data-jump>Калькулятор <i>05</i></a>
+<a href="#founder" data-jump>Основатель <i>06</i></a>
+<a href="#order" class="btn btn-d" data-jump>Оставить заявку</a>
 </div>
-
 <main>
 <section id="banners" class="banners" aria-roledescription="карусель" aria-label="Баннеры Meelda">
-  <div class="wrap">
-    <div class="ban-viewport">
-      <figure class="ban-slide is-on"><img src="assets/feature-site/hero-ecosystem.jpg" alt="Цифровая эволюция вашего заведения вместе с Meelda"></figure>
-      <figure class="ban-slide"><img src="assets/feature-site/feature-site.jpg" alt="Преимущества вашего сайта"></figure>
-      <figure class="ban-slide"><img src="assets/feature-site/feature-qr-menu.jpg" alt="Преимущества вашего QR-меню"></figure>
-      <figure class="ban-slide"><img src="assets/feature-site/feature-nfc.jpg" alt="Преимущества вашего NFC-стикера"></figure>
-    </div>
-    <div class="ban-bar">
-      <button class="ban-arrow" id="banPrev" aria-label="Предыдущий баннер"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 5l-7 7 7 7"/></svg></button>
-      <div class="ban-dots" id="banDots"></div>
-      <span class="ban-count" id="banCount">1 / 4</span>
-      <button class="ban-arrow" id="banNext" aria-label="Следующий баннер"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 5l7 7-7 7"/></svg></button>
-    </div>
-  </div>
+<div class="wrap">
+<div class="ban-viewport">
+<figure class="ban-slide is-on"><img src="assets/feature-site/hero-ecosystem.jpg" alt="Цифровая эволюция вашего заведения вместе с Meelda"></figure>
+<figure class="ban-slide"><img src="assets/feature-site/feature-site.jpg" alt="Преимущества вашего сайта"></figure>
+<figure class="ban-slide"><img src="assets/feature-site/feature-qr-menu.jpg" alt="Преимущества вашего QR-меню"></figure>
+<figure class="ban-slide"><img src="assets/feature-site/feature-nfc.jpg" alt="Преимущества вашего NFC-стикера"></figure>
+</div>
+<div class="ban-bar">
+<button class="ban-arrow" id="banPrev" aria-label="Предыдущий баннер"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div class="ban-dots" id="banDots"></div>
+<span class="ban-count" id="banCount">1 / 4</span>
+<button class="ban-arrow" id="banNext" aria-label="Следующий баннер"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+</div>
 </section>
-
 <section id="hero" class="hero">
-  <div class="wrap">
-    <div class="hero-in">
-      <span class="badge rv">Сайты, QR-меню и приложения для общепита</span>
-      <h1 class="rv">Цифровое меню для вашей кофейни</h1>
-      <p class="sub rv">Запускаем от 14 дней. Персональный платёж оплачивается сразу, подписку оформляете после пилота — сначала смотрите, как всё работает на вашем заведении.</p>
-      <div class="hero-cta rv">
-        <a href="#calculator" class="btn btn-d" data-jump>Посчитать выгоду</a>
-        <a href="#tariffs" class="btn btn-o" data-jump>Посмотреть тарифы</a>
-      </div>
-      <div class="hero-chips rv">
-        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Запуск от 14 дней</span>
-        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Подключение к кассе</span>
-        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Пилот без оплаты подписки</span>
-      </div>
-    </div>
-  </div>
+<div class="wrap">
+<div class="hero-in">
+<span class="badge rv">Сайты, QR-меню и приложения для общепита</span>
+<h1 class="rv">Цифровое меню для вашей кофейни</h1>
+<p class="sub rv">Запускаем от 14 дней. Персональный платёж оплачивается сразу, подписку оформляете после пилота — сначала смотрите, как всё работает на вашем заведении.</p>
+<div class="hero-cta rv">
+<a href="#calculator" class="btn btn-d" data-jump>Посчитать выгоду</a>
+<a href="#tariffs" class="btn btn-o" data-jump>Посмотреть тарифы</a>
+</div>
+<div class="hero-chips rv">
+<span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Запуск от 14 дней</span>
+<span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Подключение к кассе</span>
+<span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg>Пилот без оплаты подписки</span>
+</div>
+</div>
+</div>
 </section>
-
 <section id="about" class="pad">
-  <div class="wrap">
-    <h2 class="h2 rv">Немного о нас</h2>
-    <p class="sub rv">Мы делаем цифровые решения для кофеен, ресторанов и фастфуда. Вот что важно знать.</p>
-    <div class="grid4" id="aboutGrid"></div>
-  </div>
+<div class="wrap">
+<h2 class="h2 rv">Немного о нас</h2>
+<p class="sub rv">Мы делаем цифровые решения для кофеен, ресторанов и фастфуда. Вот что важно знать.</p>
+<div class="grid4" id="aboutGrid"></div>
+</div>
 </section>
-
 <section id="popular" class="pad" style="background:var(--bg-accent-soft)">
-  <div class="wrap">
-    <span class="badge rv">три инструмента в одной подписке</span>
-    <h2 class="h2 rv" style="margin-top:14px">Популярное</h2>
-    <p class="sub rv">Сайт приведёт гостя и закрепит его за вами, QR-меню примет заказ без очереди, NFC-стикер даст вам отзыв. Каждый работает сам по себе и усиливает остальные!</p>
-    <div class="pgrid" id="pgrid"></div>
-  </div>
+<div class="wrap">
+<span class="badge rv">три инструмента в одной подписке</span>
+<h2 class="h2 rv" style="margin-top:14px">Популярное</h2>
+<p class="sub rv">Сайт приведёт гостя и закрепит его за вами, QR-меню примет заказ без очереди, NFC-стикер даст вам отзыв. Каждый работает сам по себе и усиливает остальные!</p>
+<div class="pgrid" id="pgrid"></div>
+</div>
 </section>
-
 <section id="pilot" class="pad">
-  <div class="wrap">
-    <div class="pilot rv">
-      <div>
-        <span class="badge">Пилот</span>
-        <h2>Запускаем пилот без оплаты подписки</h2>
-        <p class="sub">Посмотрите, как всё работает на вашем заведении. Если захотите что-то поменять — внесём изменения до подписки.</p>
-        <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap">
-          <a href="#order" class="btn btn-d" data-jump>Запросить пилот</a>
-          <a href="#calculator" class="btn btn-o" data-jump>Сначала посчитать</a>
-        </div>
-      </div>
-      <div class="pl-list">
-        <div class="pl-item"><span class="num">1</span><div><b>Сможете посмотреть, как всё работает</b><span>Живое меню, реальные заказы и отзывы на вашем зале — до любых обязательств.</span></div></div>
-        <div class="pl-item"><span class="num">2</span><div><b>Сможем сделать продукты ещё лучше</b><span>Ваши правки на пилоте попадают в продукт до того, как вы начнёте платить.</span></div></div>
-        <div class="pl-item"><span class="num">3</span><div><b>Заплатите только за то, что вам нужно</b><span>После пилота собираем подписку из модулей, которыми вы реально пользуетесь.</span></div></div>
-      </div>
-    </div>
-  </div>
+<div class="wrap">
+<div class="pilot rv">
+<div>
+<span class="badge">Пилот</span>
+<h2>Запускаем пилот без оплаты подписки</h2>
+<p class="sub">Посмотрите, как всё работает на вашем заведении. Если захотите что-то поменять — внесём изменения до подписки.</p>
+<div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap">
+<a href="#order" class="btn btn-d" data-jump>Запросить пилот</a>
+<a href="#calculator" class="btn btn-o" data-jump>Сначала посчитать</a>
+</div>
+</div>
+<div class="pl-list">
+<div class="pl-item"><span class="num">1</span><div><b>Сможете посмотреть, как всё работает</b><span>Живое меню, реальные заказы и отзывы на вашем зале — до любых обязательств.</span></div></div>
+<div class="pl-item"><span class="num">2</span><div><b>Сможем сделать продукты ещё лучше</b><span>Ваши правки на пилоте попадают в продукт до того, как вы начнёте платить.</span></div></div>
+<div class="pl-item"><span class="num">3</span><div><b>Заплатите только за то, что вам нужно</b><span>После пилота собираем подписку из модулей, которыми вы реально пользуетесь.</span></div></div>
+</div>
+</div>
+</div>
 </section>
-
 <section id="tariffs" class="pad" style="background:var(--bg-accent-soft)">
-  <div class="wrap">
-    <h2 class="h2 rv">Тарифы</h2>
-    <p class="sub rv">Шесть уровней — от индивидуального договора до крупной сети. Первые три точки входят в подписку, дальше — регрессивная шкала.</p>
-    <div class="tgrid" id="tgrid"></div>
-    <p class="tnote rv">Персональный платёж оплачивается сразу и целиком, рассрочки нет. Он невозвратный, кроме случаев, когда запуск не состоялся или система не заработала. Доп. точки считаются по убывающей шкале: чем больше сеть, тем дешевле точка.</p>
-  </div>
+<div class="wrap">
+<h2 class="h2 rv">Тарифы</h2>
+<p class="sub rv">Шесть уровней — от индивидуального договора до крупной сети. Первые три точки входят в подписку, дальше — регрессивная шкала.</p>
+<div class="tgrid" id="tgrid"></div>
+<p class="tnote rv">Персональный платёж оплачивается сразу и целиком, рассрочки нет. Он невозвратный, кроме случаев, когда запуск не состоялся или система не заработала. Доп. точки считаются по убывающей шкале: чем больше сеть, тем дешевле точка.</p>
+</div>
 </section>
-
 <section id="calculator" class="pad">
-  <div class="wrap">
-    <h2 class="h2 rv">Калькулятор выгоды</h2>
-    <p class="sub rv">Введите свои цифры — вручную или ползунком. Посмотрите, сколько даст кросс-сейл и за сколько окупится персональный платёж.</p>
-    <div class="cg">
-      <div class="pane rv" id="calcIn"></div>
-      <div class="pane rv">
-        <div class="calc-normal" id="calcNormal">
-          <h3 class="h3" style="font-size:17px;margin-bottom:14px">Результат в месяц</h3>
-          <div class="rr"><span class="k"><em style="background:var(--h1c)"></em>Выручка сейчас</span><span class="v" id="rNow">0 ₽</span></div>
-          <div class="rr"><span class="k"><em style="background:var(--h3c)"></em><span>Прирост от допродаж<small id="rHint">—</small></span></span><span class="v pos" id="rUp">0 ₽</span></div>
-          <div class="rr"><span class="k"><em style="background:var(--h4c)"></em><span>Подписка<small id="rCostHint">—</small></span></span><span class="v" id="rCost">0 ₽</span></div>
-          <div class="rr"><span class="k"><em style="background:var(--h2c)"></em><span>Доп. точки<small id="rPtsHint">—</small></span></span><span class="v" id="rPts">0 ₽</span></div>
-          <div class="rr big"><span class="k"><em style="background:var(--h5c)"></em>Чистая выгода</span><span class="v" id="rNet">0 ₽</span></div>
-          <div class="pay"><p>Персональный платёж окупится за</p><b id="rPay">—</b></div>
-          <div class="chart">
-            <div class="chart-h"><b>Накопленный итог за 12 месяцев</b>
-              <div class="lg"><i><em style="background:var(--h3c)"></em>Прирост</i><i><em style="background:var(--h6c)"></em>Платёж + подписка</i></div>
-            </div>
-            <div class="cw" id="cw"><svg id="chart" viewBox="0 0 640 230" role="img" aria-label="График накопленного итога"></svg><div class="ct" id="ct"></div></div>
-            <div class="stack" id="stack"></div>
-            <div class="stack-lg" id="stackLg"></div>
-          </div>
-          <p class="hint" style="margin-top:14px">Расчёт ориентировочный: считается только кросс-сейл, без эффекта лояльности и доставки. Точные цифры покажем после аудита вашего меню.</p>
-        </div>
-        <div class="special-box" id="calcSpecial">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22"><path d="M12 3v18M7 7h7.5a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h8"/></svg></div>
-          <h4>Специальный тариф: от 1 900 до 5 900 ₽ в месяц</h4>
-          <p>На специальном тарифе каждая точка оформляется отдельным договором, а состав модулей собирается под заведение. Точную ставку считаем по вашему меню и потоку гостей — калькулятор её не выводит.</p>
-          <p>Соберите нужный состав в конструкторе ниже и оставьте заявку: подготовим расчёт по каждой точке отдельно.</p>
-          <a href="#order" class="btn btn-d btn-sm" data-jump>Собрать состав и запросить расчёт</a>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="wrap">
+<h2 class="h2 rv">Калькулятор выгоды</h2>
+<p class="sub rv">Введите свои цифры — вручную или ползунком. Посмотрите, сколько даст кросс-сейл и за сколько окупится персональный платёж.</p>
+<div class="cg">
+<div class="pane rv" id="calcIn"></div>
+<div class="pane rv">
+<div class="calc-normal" id="calcNormal">
+<h3 class="h3" style="font-size:17px;margin-bottom:14px">Результат в месяц</h3>
+<div class="rr"><span class="k"><em style="background:var(--h1c)"></em>Выручка сейчас</span><span class="v" id="rNow">0 ₽</span></div>
+<div class="rr"><span class="k"><em style="background:var(--h3c)"></em><span>Прирост от допродаж<small id="rHint">—</small></span></span><span class="v pos" id="rUp">0 ₽</span></div>
+<div class="rr"><span class="k"><em style="background:var(--h4c)"></em><span>Подписка<small id="rCostHint">—</small></span></span><span class="v" id="rCost">0 ₽</span></div>
+<div class="rr"><span class="k"><em style="background:var(--h2c)"></em><span>Доп. точки<small id="rPtsHint">—</small></span></span><span class="v" id="rPts">0 ₽</span></div>
+<div class="rr big"><span class="k"><em style="background:var(--h5c)"></em>Чистая выгода</span><span class="v" id="rNet">0 ₽</span></div>
+<div class="pay"><p>Персональный платёж окупится за</p><b id="rPay">—</b></div>
+<div class="chart">
+<div class="chart-h"><b>Накопленный итог за 12 месяцев</b>
+<div class="lg"><i><em style="background:var(--h3c)"></em>Прирост</i><i><em style="background:var(--h6c)"></em>Платёж + подписка</i></div>
+</div>
+<div class="cw" id="cw"><svg id="chart" viewBox="0 0 640 230" role="img" aria-label="График накопленного итога"></svg><div class="ct" id="ct"></div></div>
+<div class="stack" id="stack"></div>
+<div class="stack-lg" id="stackLg"></div>
+</div>
+<p class="hint" style="margin-top:14px">Расчёт ориентировочный: считается только кросс-сейл, без эффекта лояльности и доставки. Точные цифры покажем после аудита вашего меню.</p>
+</div>
+<div class="special-box" id="calcSpecial">
+<div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22"><path d="M12 3v18M7 7h7.5a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h8"/></svg></div>
+<h4>Специальный тариф: от 1 900 до 5 900 ₽ в месяц</h4>
+<p>На специальном тарифе каждая точка оформляется отдельным договором, а состав модулей собирается под заведение. Точную ставку считаем по вашему меню и потоку гостей — калькулятор её не выводит.</p>
+<p>Соберите нужный состав в конструкторе ниже и оставьте заявку: подготовим расчёт по каждой точке отдельно.</p>
+<a href="#order" class="btn btn-d btn-sm" data-jump>Собрать состав и запросить расчёт</a>
+</div>
+</div>
+</div>
+</div>
 </section>
-
 <section id="founder" class="pad" style="background:var(--bg-accent-soft)">
-  <div class="wrap" style="max-width:896px">
-    <div class="fd rv">
-      <div class="fd-h">
-        <div class="fd-av">ЯК</div>
-        <div><h2>Курков Ярослав</h2><p>Основатель Meelda</p></div>
-      </div>
-      <div class="fd-b">
-        <p class="lead">Мы делаем не просто софт для общепита — мы строим цифровой фундамент для тех, кто кормит людей.</p>
-        <p>Наша цель — чтобы каждая кофейня, пекарня и точка стритфуда росла не за счёт скидок и удачи, а за счёт системы, которая работает сама. Чтобы гость возвращался не потому, что его удержали, а потому что ему здесь по-настоящему хорошо.</p>
-        <p>Мы верим, что честный софт — это не про удержание клиента любой ценой, а про партнёрство на годы. Маленькая команда, большие амбиции, чистые руки. Это Meelda.</p>
-      </div>
-    </div>
-  </div>
+<div class="wrap" style="max-width:896px">
+<div class="fd rv">
+<div class="fd-h">
+<div class="fd-av">ЯК</div>
+<div><h2>Курков Ярослав</h2><p>Основатель Meelda</p></div>
+</div>
+<div class="fd-b">
+<p class="lead">Мы делаем не просто софт для общепита — мы строим цифровой фундамент для тех, кто кормит людей.</p>
+<p>Наша цель — чтобы каждая кофейня, пекарня и точка стритфуда росла не за счёт скидок и удачи, а за счёт системы, которая работает сама. Чтобы гость возвращался не потому, что его удержали, а потому что ему здесь по-настоящему хорошо.</p>
+<p>Мы верим, что честный софт — это не про удержание клиента любой ценой, а про партнёрство на годы. Маленькая команда, большие амбиции, чистые руки. Это Meelda.</p>
+</div>
+</div>
+</div>
 </section>
-
 <section id="order" class="pad">
-  <div class="wrap">
-    <h2 class="h2 rv">Подобрать и оставить заявку</h2>
-    <p class="sub rv">Выберите тариф и допы — справа посчитается стоимость. Оставьте контакты, мы напишем и всё уточним.</p>
-    <div class="og">
-      <div class="rv">
-        <div class="step"><h3>1. Тариф</h3><div class="tsel" id="cfgTariffs"></div></div>
-        <div class="step"><h3>2. Сколько точек</h3>
-          <div class="pts">
-            <button id="pMinus" aria-label="Меньше точек">−</button>
-            <div class="val"><b id="pVal">1</b><span id="pWord">точка</span></div>
-            <button id="pPlus" aria-label="Больше точек">+</button>
-          </div>
-          <p class="hint" id="pHint">Первые 3 точки входят в подписку. Дальше — регрессивная шкала.</p>
-        </div>
-        <div class="step"><h3>3. Дополнительно</h3><div id="cfgAddons"></div></div>
-        <div class="step"><h3>4. Модули для крупных клиентов</h3><div id="cfgModules"></div>
-          <p class="hint">Выкуп активов доступен на любом тарифе, персональная разработка — на Супер.</p>
-        </div>
-        <div class="step"><h3>5. Персональный платёж</h3>
-          <div class="paynote">
-            <b id="pnSum">0 ₽ — сразу, до старта работ</b>
-            <p>Платёж вносится один раз и целиком, рассрочки нет. Он невозвратный, кроме случаев, когда запуск не состоялся или система не заработала.</p>
-          </div>
-        </div>
-        <div class="step"><h3>6. О вас</h3>
-          <div class="fields">
-            <div class="f" id="f-name"><input id="iName" placeholder="Ваше имя *" autocomplete="name"><span class="em">Введите имя</span></div>
-            <div class="f" id="f-contact"><input id="iContact" placeholder="Телефон или телеграм *" autocomplete="tel"><span class="em">Укажите телефон или @ник</span></div>
-            <div class="f" id="f-cafe"><input id="iCafe" placeholder="Название заведения *" autocomplete="organization"><span class="em">Укажите название</span></div>
-            <div class="f"><input id="iAddr" placeholder="Адрес заведения"></div>
-            <div class="f"><textarea id="iMsg" rows="3" placeholder="Пара слов о заведении или вопрос"></textarea></div>
-          </div>
-        </div>
-      </div>
-      <div class="sum rv">
-        <h3>Ваш выбор</h3>
-        <div class="sl" id="sumLines"></div>
-        <div class="tot"><span>Подписка в месяц</span><b id="totVal">0 ₽</b></div>
-        <div class="once"><span>Персональный платёж (сразу)</span><b id="onceVal">0 ₽</b></div>
-        <div id="sendWrap"><button class="btn btn-d" id="send" style="width:100%;padding:14px">Отправить заявку</button></div>
-        <div class="sent" id="sent">
-          <b>Заявка готова</b>
-          <p id="sentText">Текст скопирован в буфер. Откройте чат и вставьте — ответим в течение дня.</p>
-          <div class="acts">
-            <a class="btn btn-d btn-sm" href="https://t.me/Yaroslawkurkow" target="_blank" rel="noopener noreferrer">Открыть Telegram</a>
-            <button class="btn btn-o btn-sm" id="copyAgain">Скопировать ещё раз</button>
-            <button class="btn btn-o btn-sm" id="editAgain">Изменить</button>
-          </div>
-        </div>
-        <p class="consent">Нажимая кнопку, вы соглашаетесь на обработку контактов. Никакой рассылки без вашего согласия.</p>
-      </div>
-    </div>
-  </div>
+<div class="wrap">
+<h2 class="h2 rv">Подобрать и оставить заявку</h2>
+<p class="sub rv">Выберите тариф и допы — справа посчитается стоимость. Оставьте контакты, мы напишем и всё уточним.</p>
+<div class="og">
+<div class="rv">
+<div class="step"><h3>1. Тариф</h3><div class="tsel" id="cfgTariffs"></div></div>
+<div class="step"><h3>2. Сколько точек</h3>
+<div class="pts">
+<button id="pMinus" aria-label="Меньше точек">−</button>
+<div class="val"><b id="pVal">1</b><span id="pWord">точка</span></div>
+<button id="pPlus" aria-label="Больше точек">+</button>
+</div>
+<p class="hint" id="pHint">Первые 3 точки входят в подписку. Дальше — регрессивная шкала.</p>
+</div>
+<div class="step"><h3>3. Дополнительно</h3><div id="cfgAddons"></div></div>
+<div class="step"><h3>4. Модули для крупных клиентов</h3><div id="cfgModules"></div>
+<p class="hint">Выкуп активов доступен на любом тарифе, персональная разработка — на Супер.</p>
+</div>
+<div class="step"><h3>5. Персональный платёж</h3>
+<div class="paynote">
+<b id="pnSum">0 ₽ — сразу, до старта работ</b>
+<p>Платёж вносится один раз и целиком, рассрочки нет. Он невозвратный, кроме случаев, когда запуск не состоялся или система не заработала.</p>
+</div>
+</div>
+<div class="step"><h3>6. О вас</h3>
+<div class="fields">
+<div class="f" id="f-name"><input id="iName" placeholder="Ваше имя *" autocomplete="name"><span class="em">Введите имя</span></div>
+<div class="f" id="f-contact"><input id="iContact" placeholder="Телефон или телеграм *" autocomplete="tel"><span class="em">Укажите телефон или @ник</span></div>
+<div class="f" id="f-cafe"><input id="iCafe" placeholder="Название заведения *" autocomplete="organization"><span class="em">Укажите название</span></div>
+<div class="f"><input id="iAddr" placeholder="Адрес заведения"></div>
+<div class="f"><textarea id="iMsg" rows="3" placeholder="Пара слов о заведении или вопрос"></textarea></div>
+</div>
+</div>
+</div>
+<div class="sum rv">
+<h3>Ваш выбор</h3>
+<div class="sl" id="sumLines"></div>
+<div class="tot"><span>Подписка в месяц</span><b id="totVal">0 ₽</b></div>
+<div class="once"><span>Персональный платёж (сразу)</span><b id="onceVal">0 ₽</b></div>
+<div id="sendWrap"><button class="btn btn-d" id="send" style="width:100%;padding:14px">Отправить заявку</button></div>
+<div class="sent" id="sent">
+<b>Заявка готова</b>
+<p id="sentText">Текст скопирован в буфер. Откройте чат и вставьте — ответим в течение дня.</p>
+<div class="acts">
+<a class="btn btn-d btn-sm" href="https://t.me/Yaroslawkurkow" target="_blank" rel="noopener noreferrer">Открыть Telegram</a>
+<button class="btn btn-o btn-sm" id="copyAgain">Скопировать ещё раз</button>
+<button class="btn btn-o btn-sm" id="editAgain">Изменить</button>
+</div>
+</div>
+<p class="consent">Нажимая кнопку, вы соглашаетесь на обработку контактов. Никакой рассылки без вашего согласия.</p>
+</div>
+</div>
+</div>
 </section>
 </main>
-
 <footer>
-  <div class="wrap" style="padding-top:40px">
-    <div class="fcta">
-      <div>
-        <h3>Хотите обсудить уникальный формат или особые условия?</h3>
-        <p>Напишите напрямую — ответим и подстроим предложение под вас 🤝</p>
-      </div>
-      <a href="https://t.me/Yaroslawkurkow" target="_blank" rel="noopener noreferrer" class="btn btn-d">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
-        @Yaroslawkurkow
-      </a>
-    </div>
-    <div class="fbot">
-      <div class="logo"><span class="logo-tile"><img src="assets/brand/meelda-logo.jpg" alt="" onerror="this.parentElement.classList.add('empty');this.remove()"></span><b>Meelda</b></div>
-      <span class="cp">Сайты, QR-меню и приложения для общепита</span>
-      <div class="flinks">
-        <a href="#tariffs" data-jump>Тарифы</a><a href="#calculator" data-jump>Калькулятор</a><a href="#founder" data-jump>Основатель</a>
-        <a href="#" id="replay2">Заставка</a>
-      </div>
-    </div>
-  </div>
+<div class="wrap" style="padding-top:40px">
+<div class="fcta">
+<div>
+<h3>Хотите обсудить уникальный формат или особые условия?</h3>
+<p>Напишите напрямую — ответим и подстроим предложение под вас 🤝</p>
+</div>
+<a href="https://t.me/Yaroslawkurkow" target="_blank" rel="noopener noreferrer" class="btn btn-d">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+@Yaroslawkurkow
+</a>
+</div>
+<div class="fbot">
+<div class="logo"><span class="logo-tile"><img src="assets/brand/meelda-logo.jpg" alt="" onerror="this.parentElement.classList.add('empty');this.remove()"></span><b>Meelda</b></div>
+<span class="cp">Сайты, QR-меню и приложения для общепита</span>
+<div class="flinks">
+<a href="#tariffs" data-jump>Тарифы</a><a href="#calculator" data-jump>Калькулятор</a><a href="#founder" data-jump>Основатель</a>
+<a href="#" id="replay2">Заставка</a>
+</div>
+</div>
+</div>
 </footer>
 <div id="toast"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span id="toastMsg"></span></div>
-
 <script>
 "use strict";
 (function(){
@@ -623,131 +609,129 @@ const fmt=n=>Math.round(n).toLocaleString("ru-RU");
 const rub=n=>fmt(n)+" ₽";
 const CHK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>';
 let tT;function toast(m){$("#toastMsg").textContent=m;$("#toast").classList.add("on");clearTimeout(tT);tT=setTimeout(()=>$("#toast").classList.remove("on"),2600);}
-
 $$("img[data-srcs]").forEach(img=>{
-  const list=[];
-  img.dataset.srcs.split("|").filter(Boolean).forEach(b=>{
-    ["",".jpg",".jpeg",".png",".webp"].forEach(x=>{const c=b+x;if(list.indexOf(c)<0)list.push(c);});
-  });
-  let i=0;
-  img.addEventListener("error",()=>{i++;
-    if(i<list.length){img.src=list[i];}
-    else{const box=img.closest(".media");
-      if(box){box.classList.add("noimg");box.setAttribute("data-label",box.getAttribute("data-label")+" · не найден: "+list[0]);}
-      img.remove();}});
-  img.src=list[0];
+const list=[];
+img.dataset.srcs.split("|").filter(Boolean).forEach(b=>{
+["",".jpg",".jpeg",".png",".webp"].forEach(x=>{const c=b+x;if(list.indexOf(c)<0)list.push(c);});
 });
-
+let i=0;
+img.addEventListener("error",()=>{i++;
+if(i<list.length){img.src=list[i];}
+else{const box=img.closest(".media");
+if(box){box.classList.add("noimg");box.setAttribute("data-label",box.getAttribute("data-label")+" · не найден: "+list[0]);}
+img.remove();}});
+img.src=list[0];
+});
 (function(){
-  const slides=$$(".ban-slide"),dots=$("#banDots"),count=$("#banCount"),wrap=$("#banners");
-  let i=0,timer=null,paused=false;
-  dots.innerHTML=slides.map((s,k)=>'<button role="tab" aria-label="Баннер '+(k+1)+'" data-d="'+k+'"></button>').join("");
-  const dbtns=$$("#banDots button");
-  function show(k){i=(k+slides.length)%slides.length;
-    slides.forEach((s,n)=>s.classList.toggle("is-on",n===i));
-    dbtns.forEach((b,n)=>{b.classList.toggle("on",n===i);b.setAttribute("aria-selected",n===i?"true":"false");});
-    count.textContent=(i+1)+" / "+slides.length;}
-  function arm(){clearInterval(timer);timer=setInterval(()=>{if(!paused&&!document.hidden&&!RM)show(i+1);},6000);}
-  $("#banNext").addEventListener("click",()=>{show(i+1);arm();});
-  $("#banPrev").addEventListener("click",()=>{show(i-1);arm();});
-  dots.addEventListener("click",e=>{const b=e.target.closest("[data-d]");if(!b)return;show(+b.dataset.d);arm();});
-  wrap.addEventListener("pointerenter",()=>paused=true);
-  wrap.addEventListener("pointerleave",()=>paused=false);
-  wrap.addEventListener("focusin",()=>paused=true);
-  wrap.addEventListener("focusout",()=>paused=false);
-  wrap.addEventListener("keydown",e=>{
-    if(e.key==="ArrowRight"){show(i+1);arm();}
-    if(e.key==="ArrowLeft"){show(i-1);arm();}});
-  show(0);arm();
+const slides=$$(".ban-slide"),dots=$("#banDots"),count=$("#banCount"),wrap=$("#banners");
+let i=0,timer=null,paused=false;
+dots.innerHTML=slides.map((s,k)=>'<button role="tab" aria-label="Баннер '+(k+1)+'" data-d="'+k+'"></button>').join("");
+const dbtns=$$("#banDots button");
+function show(k){i=(k+slides.length)%slides.length;
+slides.forEach((s,n)=>s.classList.toggle("is-on",n===i));
+dbtns.forEach((b,n)=>{b.classList.toggle("on",n===i);b.setAttribute("aria-selected",n===i?"true":"false");});
+count.textContent=(i+1)+" / "+slides.length;}
+function arm(){clearInterval(timer);timer=setInterval(()=>{if(!paused&&!document.hidden&&!RM)show(i+1);},6000);}
+$("#banNext").addEventListener("click",()=>{show(i+1);arm();});
+$("#banPrev").addEventListener("click",()=>{show(i-1);arm();});
+dots.addEventListener("click",e=>{const b=e.target.closest("[data-d]");if(!b)return;show(+b.dataset.d);arm();});
+wrap.addEventListener("pointerenter",()=>paused=true);
+wrap.addEventListener("pointerleave",()=>paused=false);
+wrap.addEventListener("focusin",()=>paused=true);
+wrap.addEventListener("focusout",()=>paused=false);
+wrap.addEventListener("keydown",e=>{
+if(e.key==="ArrowRight"){show(i+1);arm();}
+if(e.key==="ArrowLeft"){show(i-1);arm();}});
+show(0);arm();
 })();
-
 /* PRICING — актуальные зафиксированные суммы: персональный платёж и подписка по тарифам */
 const PRICING={
-  includedPoints:3,
-  ladder:[{from:4,to:9,price:1200},{from:10,to:19,price:800},{from:20,to:Infinity,price:500}],
-  tariffs:[
-    {id:"special",name:"Специальный",personal:null,monthly:null,individual:true,range:[1900,5900],
-     short:"Индивидуальный состав, отдельный договор на каждую точку",
-     features:["Состав модулей под заведение","Отдельный договор на каждую точку","Персональные условия и сроки","Расчёт после аудита меню"]},
-    {id:"lite",name:"Лайт",personal:8000,monthly:5500,
-     short:"QR-меню и кросс-сейл для небольшой кофейни",
-     features:["QR-меню по коду","Кросс-сейл в корзине","Подключение к кассе","Базовая клиентская база","Первые 3 точки в подписке"]},
-    {id:"start",name:"Старт",personal:11500,monthly:8200,popular:true,
-     short:"Лайт плюс сайт-витрина и NFC-стикер",
-     features:["Всё из Лайта","Сайт с меню и предзаказом","Приём онлайн-оплаты","NFC-стикер для отзывов","Отзывы на картах партнёров"]},
-    {id:"go",name:"Гоу",personal:14500,monthly:11900,
-     short:"Лояльность и механики роста чека",
-     features:["Всё из Старта","Программа лояльности","Комбо-наборы","Сегментация гостей","Расширенная аналитика"]},
-    {id:"pro",name:"Про",personal:20900,monthly:17900,
-     short:"Приложение и доставка для растущей сети",
-     features:["Всё из Гоу","Мобильное приложение","Доставка и курьеры","Приоритетная поддержка","Приоритетный доступ к обновлениям"]},
-    {id:"super",name:"Супер",personal:25500,monthly:21900,
-     short:"Всё включено плюс персональная разработка",
-     features:["Всё из Про","Продвинутые метрики и когорты","Выделенная поддержка","Участие в мероприятиях Meelda","Модуль персональной разработки"]}
-  ]
+includedPoints:3,
+ladder:[{from:4,to:9,price:1200},{from:10,to:19,price:800},{from:20,to:Infinity,price:500}],
+tariffs:[
+{id:"special",name:"Специальный",personal:null,monthly:null,individual:true,range:[1900,5900],
+short:"Индивидуальный состав, отдельный договор на каждую точку",
+features:["Состав модулей под заведение","Отдельный договор на каждую точку","Персональные условия и сроки","Расчёт после аудита меню"]},
+{id:"lite",name:"Лайт",personal:8000,monthly:5500,
+short:"QR-меню и кросс-сейл для небольшой кофейни",
+features:["QR-меню по коду","Кросс-сейл в корзине","Подключение к кассе","Базовая клиентская база","Первые 3 точки в подписке"]},
+{id:"start",name:"Старт",personal:11500,monthly:8200,popular:true,
+short:"Лайт плюс сайт-витрина и NFC-стикер",
+features:["Всё из Лайта","Сайт с меню и предзаказом","Приём онлайн-оплаты","NFC-стикер для отзывов","Отзывы на картах партнёров"]},
+{id:"go",name:"Гоу",personal:14500,monthly:11900,
+short:"Лояльность и механики роста чека",
+features:["Всё из Старта","Программа лояльности","Комбо-наборы","Сегментация гостей","Расширенная аналитика"]},
+{id:"pro",name:"Про",personal:20900,monthly:17900,
+short:"Приложение и доставка для растущей сети",
+features:["Всё из Гоу","Мобильное приложение","Доставка и курьеры","Приоритетная поддержка","Приоритетный доступ к обновлениям"]},
+{id:"super",name:"Супер",personal:25500,monthly:21900,
+short:"Всё включено плюс персональная разработка",
+features:["Всё из Про","Продвинутые метрики и когорты","Выделенная поддержка","Участие в мероприятиях Meelda","Модуль персональной разработки"]}
+]
 };
 const ADDONS=[
- {id:"loyalty",name:"Программа лояльности",price:5000,includedIn:["go","pro","super"],desc:"Баллы, уровни, шестой кофе в подарок"},
- {id:"delivery",name:"Доставка",price:8000,includedIn:["pro","super"],desc:"Курьеры, зоны, трекинг заказов"},
- {id:"analytics",name:"Расширенная аналитика",price:4000,includedIn:["go","pro","super"],desc:"RFM, когорты, прибыльность позиций"},
- {id:"marketing",name:"Маркетинг",price:6000,includedIn:[],desc:"Рассылки, пуши, конструктор акций"}];
+{id:"loyalty",name:"Программа лояльности",price:5000,includedIn:["go","pro","super"],desc:"Баллы, уровни, шестой кофе в подарок"},
+{id:"delivery",name:"Доставка",price:8000,includedIn:["pro","super"],desc:"Курьеры, зоны, трекинг заказов"},
+{id:"analytics",name:"Расширенная аналитика",price:4000,includedIn:["go","pro","super"],desc:"RFM, когорты, прибыльность позиций"},
+{id:"marketing",name:"Маркетинг",price:6000,includedIn:[],desc:"Рассылки, пуши, конструктор акций"}];
 const MODULES=[
- {id:"buyout",name:"Выкуп активов",price:40000,desc:"Исключительные права на сайт и код. Стоимость вычитается из будущих платежей по подписке.",any:true},
- {id:"custom",name:"Персональная разработка",price:90000,desc:"Уникальное решение под вашу задачу. Не передаётся конкурентам.",any:false}];
+{id:"buyout",name:"Выкуп активов",price:40000,desc:"Исключительные права на сайт и код. Стоимость вычитается из будущих платежей по подписке.",any:true},
+{id:"custom",name:"Персональная разработка",price:90000,desc:"Уникальное решение под вашу задачу. Не передаётся конкурентам.",any:false}];
 const PRODUCTS=[
- {id:"site",t:"Сайт заведения",sh:"Витрина, которая продаёт круглосуточно и держит гостя у вас.",
-  img:"assets/feature-site/product-site.jpg|assets/feature-site/product-site",
-  f:["Цифровая точка касания с клиентами","Заказы со всей планеты и предзаказ ко времени","Комбо, модификаторы, доставка и самовывоз"],cta:["#tariffs","Тарифы с сайтом"]},
- {id:"qr",t:"QR-меню",sh:"Гость заказывает со столика сам, а корзина предлагает доп к заказу.",
-  img:"assets/feature-site/product-qr.jpg|assets/feature-site/product-qr",
-  f:["Заказы, даже когда касса занята","Меню в телефоне гостя, стоп-лист без печати","Кросс-сейл: плюс 10–20% к чеку"],cta:["#calculator","Посчитать рост чека"]},
- {id:"nfc",t:"NFC-стикер",sh:"Отзыв в одно касание, пока гость ждёт напиток у стойки.",
-  img:"assets/feature-site/product-nfc.jpg|assets/feature-site/product-nfc",
-  f:["Отзывы чаще и быстрее, без поиска на карте","Работает, пока клиент ожидает заказ","Рейтинг растёт на картах партнёров"],cta:["#order","Заказать NFC-стикеры"]}];
+{id:"site",t:"Сайт заведения",sh:"Витрина, которая продаёт круглосуточно и держит гостя у вас.",
+img:"assets/feature-site/product-site.jpg|assets/feature-site/product-site",
+f:["Цифровая точка касания с клиентами","Заказы со всей планеты и предзаказ ко времени","Комбо, модификаторы, доставка и самовывоз"],cta:["#tariffs","Тарифы с сайтом"]},
+{id:"qr",t:"QR-меню",sh:"Гость заказывает со столика сам, а корзина предлагает доп к заказу.",
+img:"assets/feature-site/product-qr.jpg|assets/feature-site/product-qr",
+f:["Заказы, даже когда касса занята","Меню в телефоне гостя, стоп-лист без печати","Кросс-сейл: плюс 10–20% к чеку"],cta:["#calculator","Посчитать рост чека"]},
+{id:"nfc",t:"NFC-стикер",sh:"Отзыв в одно касание, пока гость ждёт напиток у стойки.",
+img:"assets/feature-site/product-nfc.jpg|assets/feature-site/product-nfc",
+f:["Отзывы чаще и быстрее, без поиска на карте","Работает, пока клиент ожидает заказ","Рейтинг растёт на картах партнёров"],cta:["#order","Заказать NFC-стикеры"]}];
 const T=id=>PRICING.tariffs.find(t=>t.id===id);
 const rng=t=>t.range?(fmt(t.range[0])+" – "+fmt(t.range[1])+" ₽"):null;
 function tierOf(i){return PRICING.ladder.find(l=>i>=l.from&&i<=l.to);}
 function extraPointsCost(points){let s=0;for(let i=PRICING.includedPoints+1;i<=points;i++){const t=tierOf(i);if(t)s+=t.price;}return s;}
 function plural(n){const a=n%100,b=n%10;return a>10&&a<20?"точек":b===1?"точка":b>1&&b<5?"точки":"точек";}
-
 const IC={moon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>',
 sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>'};
 let theme="light";try{theme=localStorage.getItem("meelda-theme")||"light";}catch(_){}
 function applyTheme(){document.documentElement.setAttribute("data-theme",theme);$("#theme").innerHTML=theme==="light"?IC.moon:IC.sun;
-  document.querySelector('meta[name=theme-color]').setAttribute("content",theme==="light"?"#FAF7F2":"#16140F");drawChart();}
+document.querySelector('meta[name=theme-color]').setAttribute("content",theme==="light"?"#FAF7F2":"#16140F");drawChart();}
 $("#theme").addEventListener("click",()=>{theme=theme==="light"?"dark":"light";try{localStorage.setItem("meelda-theme",theme);}catch(_){}applyTheme();});
-
 const ABOUT=[
 {t:"Запуск от 14 дней",d:"От старта работ до работающего меню. Подключаемся к кассе, загружаем меню, печатаем QR-коды.",i:'<path d="M12 7v5l3 2"/><circle cx="12" cy="12" r="9"/>'},
 {t:"Персональный платёж — сразу",d:"Вносится один раз и целиком, до начала работ. Рассрочки нет. Платёж невозвратный, кроме случаев, когда запуск не состоялся или система не заработала.",i:'<rect x="2.5" y="6" width="19" height="13" rx="2.5"/><path d="M2.5 10h19"/>'},
 {t:"Рост среднего чека",d:"Кросс-сейл предлагает гостю допы к заказу. В среднем плюс 10–20% к чеку без скидок.",i:'<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>'},
 {t:"Пилот без оплаты подписки",d:"Сначала смотрите, как всё работает на вашем зале. Подписку оформляете только после пилота.",i:'<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/>'}];
 $("#aboutGrid").innerHTML=ABOUT.map(a=>'<div class="ac rv"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'+a.i+'</svg></div><h3>'+a.t+'</h3><p>'+a.d+'</p></div>').join("");
-
 $("#pgrid").innerHTML=PRODUCTS.map(p=>'<article class="pc rv">'+
- '<figure class="media sq" data-label="'+p.t+'"><img data-srcs="'+p.img+'" alt="'+p.t+' — стеклянная модель продукта"></figure>'+
- '<div class="pc-b"><h3>'+p.t+'</h3><p class="sh">'+p.sh+'</p><ul>'+
- p.f.map(f=>'<li>'+CHK+'<span>'+f+'</span></li>').join("")+'</ul>'+
- '<a href="'+p.cta[0]+'" class="btn btn-o btn-sm" data-jump>'+p.cta[1]+'</a></div></article>').join("");
-
+'<figure class="media sq" data-label="'+p.t+'"><img data-srcs="'+p.img+'" alt="'+p.t+' — стеклянная модель продукта"></figure>'+
+'<div class="pc-b"><h3>'+p.t+'</h3><p class="sh">'+p.sh+'</p><ul>'+
+p.f.map(f=>'<li>'+CHK+'<span>'+f+'</span></li>').join("")+'</ul>'+
+'<a href="'+p.cta[0]+'" class="btn btn-o btn-sm" data-jump>'+p.cta[1]+'</a></div></article>').join("");
+$$("#pgrid img[data-srcs]").forEach(function(img){
+var list=[];img.dataset.srcs.split("|").filter(Boolean).forEach(function(b){["",".jpg",".jpeg",".png",".webp"].forEach(function(x){var c=b+x;if(list.indexOf(c)<0)list.push(c);});});
+var i=0;
+img.addEventListener("error",function(){i++;if(i<list.length){img.src=list[i];}else{var box=img.closest(".media");if(box){box.classList.add("noimg");box.setAttribute("data-label",box.getAttribute("data-label")+" · не найден: "+list[0]);}img.remove();}});
+img.src=list[0];
+});
 function renderTariffs(){
-  $("#tgrid").innerHTML=PRICING.tariffs.map(t=>{
-    const price=t.individual
-      ?'<div class="pr2">'+rng(t)+'<s> /мес</s></div><p class="pers">Подписка и персональный платёж — по договору на точку</p>'
-      :'<div class="pr2">'+fmt(t.monthly)+' ₽<s> /мес</s></div><p class="pers">Персональный платёж '+fmt(t.personal)+' ₽ — сразу</p>';
-    return '<div class="tp rv'+(t.popular?" pop":"")+'">'+(t.popular?'<span class="tag">Популярный</span>':"")+
-    '<h3>'+t.name+'</h3><p class="sh">'+t.short+'</p>'+price+'<ul>'+
-    t.features.map(f=>'<li>'+CHK+'<span>'+f+'</span></li>').join("")+'</ul>'+
-    '<button class="btn btn-o btn-sm" data-pick="'+t.id+'">Выбрать</button></div>';
-  }).join("");
-  $$("#tgrid [data-pick]").forEach(b=>b.addEventListener("click",()=>{selectTariff(b.dataset.pick);jump("#order");}));
-  observeRv();
+$("#tgrid").innerHTML=PRICING.tariffs.map(t=>{
+const price=t.individual
+?'<div class="pr2">'+rng(t)+'<s> /мес</s></div><p class="pers">Подписка и персональный платёж — по договору на точку</p>'
+:'<div class="pr2">'+fmt(t.monthly)+' ₽<s> /мес</s></div><p class="pers">Персональный платёж '+fmt(t.personal)+' ₽ — сразу</p>';
+return '<div class="tp rv'+(t.popular?" pop":"")+'">'+(t.popular?'<span class="tag">Популярный</span>':"")+
+'<h3>'+t.name+'</h3><p class="sh">'+t.short+'</p>'+price+'<ul>'+
+t.features.map(f=>'<li>'+CHK+'<span>'+f+'</span></li>').join("")+'</ul>'+
+'<button class="btn btn-o btn-sm" data-pick="'+t.id+'">Выбрать</button></div>';
+}).join("");
+$$("#tgrid [data-pick]").forEach(b=>b.addEventListener("click",()=>{selectTariff(b.dataset.pick);jump("#order");}));
+observeRv();
 }
 function selectTariff(id){CFG.tariffId=id;
-  CFG.addons=CFG.addons.filter(a=>!ADDONS.find(x=>x.id===a).includedIn.includes(id));
-  if(id!=="super")CFG.modules=CFG.modules.filter(m=>m!=="custom");
-  renderCfg();}
-
+CFG.addons=CFG.addons.filter(a=>!ADDONS.find(x=>x.id===a).includedIn.includes(id));
+if(id!=="super")CFG.modules=CFG.modules.filter(m=>m!=="custom");
+renderCfg();}
 const C={avgCheck:150,orders:70,days:30,conversion:25,addonPrice:100,tariffId:"start",points:1};
 const FIELDS=[
 {k:"avgCheck",l:"Средний чек",min:50,max:2000,step:10,s:"₽"},
@@ -761,196 +745,192 @@ $("#calcIn").innerHTML=FIELDS.map(f=>'<div class="si"><div class="si-h"><label f
 '<div class="ladder" id="ladder"></div></div>';
 function rangeFill(el){const p=(el.value-el.min)/(el.max-el.min)*100;el.style.background="linear-gradient(90deg,var(--accent) "+p+"%,var(--border) "+p+"%)";}
 function syncCalcInputs(){FIELDS.forEach(f=>{const n=$("#n-"+f.k),r=$("#r-"+f.k);n.value=C[f.k];r.value=C[f.k];rangeFill(r);});
-  $$("#calcTariffs button").forEach(b=>b.classList.toggle("on",b.dataset.ct===C.tariffId));}
+$$("#calcTariffs button").forEach(b=>b.classList.toggle("on",b.dataset.ct===C.tariffId));}
 FIELDS.forEach(f=>{
-  const n=$("#n-"+f.k),r=$("#r-"+f.k);
-  r.addEventListener("input",()=>{C[f.k]=+r.value;n.value=r.value;rangeFill(r);calc();});
-  n.addEventListener("input",()=>{if(n.value==="")return;C[f.k]=clamp(+n.value||f.min,f.min,f.max);r.value=C[f.k];rangeFill(r);calc();});
-  n.addEventListener("blur",()=>{C[f.k]=clamp(+n.value||f.min,f.min,f.max);n.value=C[f.k];r.value=C[f.k];rangeFill(r);calc();});
+const n=$("#n-"+f.k),r=$("#r-"+f.k);
+r.addEventListener("input",()=>{C[f.k]=+r.value;n.value=r.value;rangeFill(r);calc();});
+n.addEventListener("input",()=>{if(n.value==="")return;C[f.k]=clamp(+n.value||f.min,f.min,f.max);r.value=C[f.k];rangeFill(r);calc();});
+n.addEventListener("blur",()=>{C[f.k]=clamp(+n.value||f.min,f.min,f.max);n.value=C[f.k];r.value=C[f.k];rangeFill(r);calc();});
 });
 $("#calcTariffs").addEventListener("click",e=>{const b=e.target.closest("[data-ct]");if(!b)return;C.tariffId=b.dataset.ct;
-  $$("#calcTariffs button").forEach(x=>x.classList.toggle("on",x===b));calc();});
+$$("#calcTariffs button").forEach(x=>x.classList.toggle("on",x===b));calc();});
 function renderLadder(){
-  const t=T(C.tariffId);
-  if(t.individual){$("#ladder").innerHTML='<div class="lh">Шкала точек</div><div class="lr"><span>Каждая точка</span><b>отдельный договор</b></div>';return;}
-  let h='<div class="lh">Шкала доп. точек</div><div class="lr free'+(C.points<=PRICING.includedPoints?" hit":"")+'"><span>Точки 1–'+PRICING.includedPoints+'</span><b>в подписке</b></div>';
-  PRICING.ladder.forEach(l=>{
-    const label=l.to===Infinity?("Точки "+l.from+"+"):(l.from===l.to?("Точка "+l.from):("Точки "+l.from+"–"+l.to));
-    const hit=C.points>=l.from&&C.points<=l.to;
-    h+='<div class="lr'+(hit?" hit":"")+'"><span>'+label+'</span><b>'+fmt(l.price)+' ₽/точка</b></div>';
-  });
-  $("#ladder").innerHTML=h;
+const t=T(C.tariffId);
+if(t.individual){$("#ladder").innerHTML='<div class="lh">Шкала точек</div><div class="lr"><span>Каждая точка</span><b>отдельный договор</b></div>';return;}
+let h='<div class="lh">Шкала доп. точек</div><div class="lr free'+(C.points<=PRICING.includedPoints?" hit":"")+'"><span>Точки 1–'+PRICING.includedPoints+'</span><b>в подписке</b></div>';
+PRICING.ladder.forEach(l=>{
+const label=l.to===Infinity?("Точки "+l.from+"+"):(l.from===l.to?("Точка "+l.from):("Точки "+l.from+"–"+l.to));
+const hit=C.points>=l.from&&C.points<=l.to;
+h+='<div class="lr'+(hit?" hit":"")+'"><span>'+label+'</span><b>'+fmt(l.price)+' ₽/точка</b></div>';
+});
+$("#ladder").innerHTML=h;
 }
 let LAST=null;
 function calc(){
-  const t=T(C.tariffId);renderLadder();
-  const special=!!t.individual;
-  $("#calcSpecial").classList.toggle("on",special);
-  $("#calcNormal").classList.toggle("off",special);
-  if(special){LAST=null;return;}
-  const now=C.avgCheck*C.orders*C.days*C.points;
-  const up=C.orders*C.days*(C.conversion/100)*C.addonPrice*C.points;
-  const pts=extraPointsCost(C.points);
-  const base=t.monthly, total=base+pts, net=up-total;
-  const perDay=C.days>0?up/C.days:0;
-  const pay=perDay>0?Math.max(1,Math.ceil(t.personal/perDay)):null;
-  LAST={now,up,base,pts,total,personal:t.personal,net,pay,t};
-  $("#rNow").textContent=rub(now);
-  $("#rUp").textContent="+"+rub(up);
-  $("#rHint").textContent="~"+Math.round(C.orders*C.conversion/100*C.points)+" гостей в день добавят доп по "+fmt(C.addonPrice)+" ₽";
-  $("#rCost").textContent="−"+rub(base);
-  $("#rCostHint").textContent="Тариф "+t.name;
-  $("#rPts").textContent=pts?"−"+rub(pts):"0 ₽";
-  $("#rPtsHint").textContent=C.points<=PRICING.includedPoints?("все "+C.points+" "+plural(C.points)+" входят в подписку"):((C.points-PRICING.includedPoints)+" доп. "+plural(C.points-PRICING.includedPoints)+" по шкале");
-  const n=$("#rNet");n.textContent=(net>=0?"+":"")+rub(net);n.className="v "+(net>=0?"pos":"neg");
-  $("#rPay").textContent=pay?pay+" дн.":"—";
-  drawChart();drawStack();
+const t=T(C.tariffId);renderLadder();
+const special=!!t.individual;
+$("#calcSpecial").classList.toggle("on",special);
+$("#calcNormal").classList.toggle("off",special);
+if(special){LAST=null;return;}
+const now=C.avgCheck*C.orders*C.days*C.points;
+const up=C.orders*C.days*(C.conversion/100)*C.addonPrice*C.points;
+const pts=extraPointsCost(C.points);
+const base=t.monthly, total=base+pts, net=up-total;
+const perDay=C.days>0?up/C.days:0;
+const pay=perDay>0?Math.max(1,Math.ceil(t.personal/perDay)):null;
+LAST={now,up,base,pts,total,personal:t.personal,net,pay,t};
+$("#rNow").textContent=rub(now);
+$("#rUp").textContent="+"+rub(up);
+$("#rHint").textContent="~"+Math.round(C.orders*C.conversion/100*C.points)+" гостей в день добавят доп по "+fmt(C.addonPrice)+" ₽";
+$("#rCost").textContent="−"+rub(base);
+$("#rCostHint").textContent="Тариф "+t.name;
+$("#rPts").textContent=pts?"−"+rub(pts):"0 ₽";
+$("#rPtsHint").textContent=C.points<=PRICING.includedPoints?("все "+C.points+" "+plural(C.points)+" входят в подписку"):((C.points-PRICING.includedPoints)+" доп. "+plural(C.points-PRICING.includedPoints)+" по шкале");
+const n=$("#rNet");n.textContent=(net>=0?"+":"")+rub(net);n.className="v "+(net>=0?"pos":"neg");
+$("#rPay").textContent=pay?pay+" дн.":"—";
+drawChart();drawStack();
 }
 function drawStack(){
-  if(!LAST)return;const{up,base,pts,personal,t}=LAST;
-  const parts=[["Прирост от допродаж",up,"var(--h3c)"],["Подписка "+t.name,base,"var(--h4c)"],["Доп. точки",pts,"var(--h5c)"],["Персональный платёж",personal,"var(--h2c)"]].filter(p=>p[1]>0);
-  const tot=parts.reduce((s,p)=>s+p[1],0)||1;
-  $("#stack").innerHTML=parts.map(p=>'<i style="width:'+(p[1]/tot*100)+'%;background:'+p[2]+'"></i>').join("");
-  $("#stackLg").innerHTML=parts.map(p=>'<i><em style="background:'+p[2]+'"></em>'+p[0]+' · '+rub(p[1])+'</i>').join("");
+if(!LAST)return;const{up,base,pts,personal,t}=LAST;
+const parts=[["Прирост от допродаж",up,"var(--h3c)"],["Подписка "+t.name,base,"var(--h4c)"],["Доп. точки",pts,"var(--h5c)"],["Персональный платёж",personal,"var(--h2c)"]].filter(p=>p[1]>0);
+const tot=parts.reduce((s,p)=>s+p[1],0)||1;
+$("#stack").innerHTML=parts.map(p=>'<i style="width:'+(p[1]/tot*100)+'%;background:'+p[2]+'"></i>').join("");
+$("#stackLg").innerHTML=parts.map(p=>'<i><em style="background:'+p[2]+'"></em>'+p[0]+' · '+rub(p[1])+'</i>').join("");
 }
 function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim();}
 function drawChart(){
-  if(!LAST)return;const{up,total,personal}=LAST;
-  const W=640,H=230,pl=52,pr=12,pt=14,pb=30,iw=W-pl-pr,ih=H-pt-pb,M=12;
-  const gain=m=>up*m, spend=m=>personal+total*m;
-  const max=Math.max(gain(M),spend(M),1)*1.08;
-  const X=i=>pl+iw*(i/M), Y=v=>pt+ih-(v/max)*ih;
-  const g=css("--h3c"),r=css("--h6c"),bd=css("--border"),mu=css("--text-dim"),ac=css("--accent");
-  let grid="";
-  for(let i=0;i<=4;i++){const v=max*i/4,y=Y(v);
-    grid+='<line x1="'+pl+'" y1="'+y.toFixed(1)+'" x2="'+(W-pr)+'" y2="'+y.toFixed(1)+'" stroke="'+bd+'" stroke-width="1"/>'+
-    '<text x="'+(pl-8)+'" y="'+(y+4).toFixed(1)+'" text-anchor="end" fill="'+mu+'" font-size="10" font-family="Golos Text,sans-serif">'+(v>=1000?Math.round(v/1000)+"к":Math.round(v))+'</text>';}
-  const P=f=>Array.from({length:M+1},(_,i)=>[X(i),Y(f(i))]);
-  const path=p=>p.map((q,i)=>(i?"L":"M")+q[0].toFixed(1)+" "+q[1].toFixed(1)).join(" ");
-  const gp=P(gain),sp=P(spend);
-  const area=path(gp)+" L"+X(M).toFixed(1)+" "+Y(0).toFixed(1)+" L"+pl+" "+Y(0).toFixed(1)+" Z";
-  let cross="";const d=up-total;
-  if(d>0){const m=personal/d;if(m<=M){const cx=X(m),cy=Y(gain(m));
-    cross='<line x1="'+cx.toFixed(1)+'" y1="'+pt+'" x2="'+cx.toFixed(1)+'" y2="'+(pt+ih)+'" stroke="'+ac+'" stroke-width="1" stroke-dasharray="3 3"/>'+
-    '<circle cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="5" fill="'+ac+'" stroke="'+css("--bg-card")+'" stroke-width="2"/>'+
-    '<text x="'+clamp(cx,pl+40,W-pr-40).toFixed(1)+'" y="'+(pt+11)+'" text-anchor="middle" fill="'+ac+'" font-size="10" font-weight="600" font-family="Golos Text,sans-serif">выход в плюс</text>';}}
-  let xl="";for(let i=0;i<=M;i+=3)xl+='<text x="'+X(i).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle" fill="'+mu+'" font-size="10" font-family="Golos Text,sans-serif">'+(i===0?"старт":i+" мес")+'</text>';
-  $("#chart").innerHTML='<defs><linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+g+'" stop-opacity=".26"/><stop offset="1" stop-color="'+g+'" stop-opacity=".02"/></linearGradient></defs>'+
-   grid+'<path d="'+area+'" fill="url(#gg)"/><path d="'+path(sp)+'" fill="none" stroke="'+r+'" stroke-width="2" stroke-dasharray="6 4"/>'+
-   '<path d="'+path(gp)+'" fill="none" stroke="'+g+'" stroke-width="2.6" stroke-linecap="round"/>'+cross+xl+
-   '<line id="hv" x1="0" y1="'+pt+'" x2="0" y2="'+(pt+ih)+'" stroke="'+mu+'" stroke-width="1" opacity="0"/>'+
-   '<rect id="hit" x="'+pl+'" y="'+pt+'" width="'+iw+'" height="'+ih+'" fill="transparent" style="cursor:crosshair"/>';
-  const svg=$("#chart"),hit=$("#hit"),hv=$("#hv"),tip=$("#ct");
-  hit.addEventListener("pointermove",e=>{
-    const b=svg.getBoundingClientRect(),px=(e.clientX-b.left)/b.width*W;
-    const i=clamp(Math.round((px-pl)/iw*M),0,M),x=X(i);
-    hv.setAttribute("x1",x);hv.setAttribute("x2",x);hv.setAttribute("opacity",".55");
-    tip.classList.add("on");tip.style.left=(x/W*b.width)+"px";tip.style.top=(Y(gain(i))/H*b.height)+"px";
-    const net=gain(i)-spend(i);
-    tip.innerHTML="<b>"+(i===0?"Старт":i+" месяц")+"</b><u>Прирост: "+rub(gain(i))+"</u><u>Затраты: "+rub(spend(i))+"</u><u style='color:"+(net>=0?g:r)+"'>Итог: "+rub(net)+"</u>";
-  });
-  hit.addEventListener("pointerleave",()=>{tip.classList.remove("on");hv.setAttribute("opacity","0");});
+if(!LAST)return;const{up,total,personal}=LAST;
+const W=640,H=230,pl=52,pr=12,pt=14,pb=30,iw=W-pl-pr,ih=H-pt-pb,M=12;
+const gain=m=>up*m, spend=m=>personal+total*m;
+const max=Math.max(gain(M),spend(M),1)*1.08;
+const X=i=>pl+iw*(i/M), Y=v=>pt+ih-(v/max)*ih;
+const g=css("--h3c"),r=css("--h6c"),bd=css("--border"),mu=css("--text-dim"),ac=css("--accent");
+let grid="";
+for(let i=0;i<=4;i++){const v=max*i/4,y=Y(v);
+grid+='<line x1="'+pl+'" y1="'+y.toFixed(1)+'" x2="'+(W-pr)+'" y2="'+y.toFixed(1)+'" stroke="'+bd+'" stroke-width="1"/>'+
+'<text x="'+(pl-8)+'" y="'+(y+4).toFixed(1)+'" text-anchor="end" fill="'+mu+'" font-size="10" font-family="Golos Text,sans-serif">'+(v>=1000?Math.round(v/1000)+"к":Math.round(v))+'</text>';}
+const P=f=>Array.from({length:M+1},(_,i)=>[X(i),Y(f(i))]);
+const path=p=>p.map((q,i)=>(i?"L":"M")+q[0].toFixed(1)+" "+q[1].toFixed(1)).join(" ");
+const gp=P(gain),sp=P(spend);
+const area=path(gp)+" L"+X(M).toFixed(1)+" "+Y(0).toFixed(1)+" L"+pl+" "+Y(0).toFixed(1)+" Z";
+let cross="";const d=up-total;
+if(d>0){const m=personal/d;if(m<=M){const cx=X(m),cy=Y(gain(m));
+cross='<line x1="'+cx.toFixed(1)+'" y1="'+pt+'" x2="'+cx.toFixed(1)+'" y2="'+(pt+ih)+'" stroke="'+ac+'" stroke-width="1" stroke-dasharray="3 3"/>'+
+'<circle cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="5" fill="'+ac+'" stroke="'+css("--bg-card")+'" stroke-width="2"/>'+
+'<text x="'+clamp(cx,pl+40,W-pr-40).toFixed(1)+'" y="'+(pt+11)+'" text-anchor="middle" fill="'+ac+'" font-size="10" font-weight="600" font-family="Golos Text,sans-serif">выход в плюс</text>';}}
+let xl="";for(let i=0;i<=M;i+=3)xl+='<text x="'+X(i).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle" fill="'+mu+'" font-size="10" font-family="Golos Text,sans-serif">'+(i===0?"старт":i+" мес")+'</text>';
+$("#chart").innerHTML='<defs><linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+g+'" stop-opacity=".26"/><stop offset="1" stop-color="'+g+'" stop-opacity=".02"/></linearGradient></defs>'+
+grid+'<path d="'+area+'" fill="url(#gg)"/><path d="'+path(sp)+'" fill="none" stroke="'+r+'" stroke-width="2" stroke-dasharray="6 4"/>'+
+'<path d="'+path(gp)+'" fill="none" stroke="'+g+'" stroke-width="2.6" stroke-linecap="round"/>'+cross+xl+
+'<line id="hv" x1="0" y1="'+pt+'" x2="0" y2="'+(pt+ih)+'" stroke="'+mu+'" stroke-width="1" opacity="0"/>'+
+'<rect id="hit" x="'+pl+'" y="'+pt+'" width="'+iw+'" height="'+ih+'" fill="transparent" style="cursor:crosshair"/>';
+const svg=$("#chart"),hit=$("#hit"),hv=$("#hv"),tip=$("#ct");
+hit.addEventListener("pointermove",e=>{
+const b=svg.getBoundingClientRect(),px=(e.clientX-b.left)/b.width*W;
+const i=clamp(Math.round((px-pl)/iw*M),0,M),x=X(i);
+hv.setAttribute("x1",x);hv.setAttribute("x2",x);hv.setAttribute("opacity",".55");
+tip.classList.add("on");tip.style.left=(x/W*b.width)+"px";tip.style.top=(Y(gain(i))/H*b.height)+"px";
+const net=gain(i)-spend(i);
+tip.innerHTML="<b>"+(i===0?"Старт":i+" месяц")+"</b><u>Прирост: "+rub(gain(i))+"</u><u>Затраты: "+rub(spend(i))+"</u><u style='color:"+(net>=0?g:r)+"'>Итог: "+rub(net)+"</u>";
+});
+hit.addEventListener("pointerleave",()=>{tip.classList.remove("on");hv.setAttribute("opacity","0");});
 }
-
 const CFG={tariffId:"start",points:1,addons:[],modules:[]};
 function cfgCalc(){
-  const t=T(CFG.tariffId);
-  if(t.individual)return{t,individual:true,base:0,personal:0,pts:0,addSum:0,buy:0,cus:0};
-  const pts=extraPointsCost(CFG.points);
-  const addSum=CFG.addons.reduce((s,id)=>s+ADDONS.find(a=>a.id===id).price,0);
-  const buy=CFG.modules.includes("buyout")?MODULES[0].price:0;
-  const cus=CFG.modules.includes("custom")?MODULES[1].price:0;
-  return{t,individual:false,base:t.monthly+pts+addSum,personal:t.personal,pts,addSum,buy,cus};
+const t=T(CFG.tariffId);
+if(t.individual)return{t,individual:true,base:0,personal:0,pts:0,addSum:0,buy:0,cus:0};
+const pts=extraPointsCost(CFG.points);
+const addSum=CFG.addons.reduce((s,id)=>s+ADDONS.find(a=>a.id===id).price,0);
+const buy=CFG.modules.includes("buyout")?MODULES[0].price:0;
+const cus=CFG.modules.includes("custom")?MODULES[1].price:0;
+return{t,individual:false,base:t.monthly+pts+addSum,personal:t.personal,pts,addSum,buy,cus};
 }
 function renderCfg(){
-  const c=cfgCalc(),t=c.t;
-  $("#cfgTariffs").innerHTML=PRICING.tariffs.map(x=>'<button data-t="'+x.id+'"'+(x.id===CFG.tariffId?' class="on"':"")+'><b>'+x.name+'</b><span>'+(x.individual?(rng(x)+" /мес"):fmt(x.monthly)+" ₽/мес")+'</span></button>').join("");
-  $("#pVal").textContent=CFG.points;$("#pWord").textContent=plural(CFG.points);
-  $("#pHint").textContent=t.individual?"На специальном тарифе каждая точка оформляется отдельным договором.":
-    (CFG.points<=PRICING.includedPoints?("Первые "+PRICING.includedPoints+" точки входят в подписку. Доплата за точки не начисляется."):
-    ("Доп. точек: "+(CFG.points-PRICING.includedPoints)+" · "+rub(extraPointsCost(CFG.points))+"/мес по регрессивной шкале."));
-  const avail=ADDONS.filter(a=>!a.includedIn.includes(CFG.tariffId));
-  $("#cfgAddons").innerHTML=avail.length?avail.map(a=>{const on=CFG.addons.includes(a.id);
-    return '<button class="opt'+(on?" on":"")+'" data-a="'+a.id+'"><span class="l"><span class="cb">'+CHK+'</span><span><b>'+a.name+'</b><small>'+a.desc+'</small></span></span><span class="pz">+'+fmt(a.price)+' ₽/мес</span></button>';
-  }).join(""):'<div class="opt" style="cursor:default"><span class="l"><span><b>В этом тарифе всё уже включено</b><small>Дополнительные модули не требуются</small></span></span></div>';
-  $("#cfgModules").innerHTML=MODULES.map(m=>{
-    const allowed=m.any||CFG.tariffId==="super";const on=CFG.modules.includes(m.id);
-    return '<button class="opt'+(on?" on":"")+'" data-m="'+m.id+'"'+(allowed?"":" disabled style=\"opacity:.45;cursor:not-allowed\"")+'><span class="l"><span class="cb">'+CHK+'</span><span><b>'+m.name+'</b><small>'+m.desc+(allowed?"":" Доступно на тарифе Супер.")+'</small></span></span><span class="pz">от '+fmt(m.price)+' ₽</span></button>';
-  }).join("");
-  const L=[];
-  L.push(["Тариф "+t.name,t.individual?(rng(t)+" /мес"):fmt(t.monthly)+" ₽"]);
-  if(!t.individual&&c.pts)L.push(["Доп. точки ("+(CFG.points-PRICING.includedPoints)+")",fmt(c.pts)+" ₽"]);
-  if(t.individual)L.push(["Точек · отдельных договоров",CFG.points]);
-  CFG.addons.forEach(id=>{const a=ADDONS.find(x=>x.id===id);L.push([a.name,(t.individual?"в расчёт":"+"+fmt(a.price)+" ₽")]);});
-  if(c.buy)L.push(["Выкуп активов (разово)","от "+fmt(c.buy)+" ₽","acc"]);
-  if(c.cus)L.push(["Персональная разработка","от "+fmt(c.cus)+" ₽","acc"]);
-  $("#sumLines").innerHTML=L.map(r=>'<div class="r'+(r[2]?" "+r[2]:"")+'"><span>'+r[0]+'</span><b>'+r[1]+'</b></div>').join("");
-  $("#totVal").textContent=t.individual?"по договору":fmt(c.base)+" ₽";
-  $("#onceVal").textContent=t.individual?"по договору":fmt(c.personal)+" ₽";
-  $("#pnSum").textContent=t.individual?"Сумма — по договору, сразу и целиком":(fmt(c.personal)+" ₽ — сразу, до старта работ");
+const c=cfgCalc(),t=c.t;
+$("#cfgTariffs").innerHTML=PRICING.tariffs.map(x=>'<button data-t="'+x.id+'"'+(x.id===CFG.tariffId?' class="on"':"")+'><b>'+x.name+'</b><span>'+(x.individual?(rng(x)+" /мес"):fmt(x.monthly)+" ₽/мес")+'</span></button>').join("");
+$("#pVal").textContent=CFG.points;$("#pWord").textContent=plural(CFG.points);
+$("#pHint").textContent=t.individual?"На специальном тарифе каждая точка оформляется отдельным договором.":
+(CFG.points<=PRICING.includedPoints?("Первые "+PRICING.includedPoints+" точки входят в подписку. Доплата за точки не начисляется."):
+("Доп. точек: "+(CFG.points-PRICING.includedPoints)+" · "+rub(extraPointsCost(CFG.points))+"/мес по регрессивной шкале."));
+const avail=ADDONS.filter(a=>!a.includedIn.includes(CFG.tariffId));
+$("#cfgAddons").innerHTML=avail.length?avail.map(a=>{const on=CFG.addons.includes(a.id);
+return '<button class="opt'+(on?" on":"")+'" data-a="'+a.id+'"><span class="l"><span class="cb">'+CHK+'</span><span><b>'+a.name+'</b><small>'+a.desc+'</small></span></span><span class="pz">+'+fmt(a.price)+' ₽/мес</span></button>';
+}).join(""):'<div class="opt" style="cursor:default"><span class="l"><span><b>В этом тарифе всё уже включено</b><small>Дополнительные модули не требуются</small></span></span></div>';
+$("#cfgModules").innerHTML=MODULES.map(m=>{
+const allowed=m.any||CFG.tariffId==="super";const on=CFG.modules.includes(m.id);
+return '<button class="opt'+(on?" on":"")+'" data-m="'+m.id+'"'+(allowed?"":" disabled style=\"opacity:.45;cursor:not-allowed\"")+'><span class="l"><span class="cb">'+CHK+'</span><span><b>'+m.name+'</b><small>'+m.desc+(allowed?"":" Доступно на тарифе Супер.")+'</small></span></span><span class="pz">от '+fmt(m.price)+' ₽</span></button>';
+}).join("");
+const L=[];
+L.push(["Тариф "+t.name,t.individual?(rng(t)+" /мес"):fmt(t.monthly)+" ₽"]);
+if(!t.individual&&c.pts)L.push(["Доп. точки ("+(CFG.points-PRICING.includedPoints)+")",fmt(c.pts)+" ₽"]);
+if(t.individual)L.push(["Точек · отдельных договоров",CFG.points]);
+CFG.addons.forEach(id=>{const a=ADDONS.find(x=>x.id===id);L.push([a.name,(t.individual?"в расчёт":"+"+fmt(a.price)+" ₽")]);});
+if(c.buy)L.push(["Выкуп активов (разово)","от "+fmt(c.buy)+" ₽","acc"]);
+if(c.cus)L.push(["Персональная разработка","от "+fmt(c.cus)+" ₽","acc"]);
+$("#sumLines").innerHTML=L.map(r=>'<div class="r'+(r[2]?" "+r[2]:"")+'"><span>'+r[0]+'</span><b>'+r[1]+'</b></div>').join("");
+$("#totVal").textContent=t.individual?"по договору":fmt(c.base)+" ₽";
+$("#onceVal").textContent=t.individual?"по договору":fmt(c.personal)+" ₽";
+$("#pnSum").textContent=t.individual?"Сумма — по договору, сразу и целиком":(fmt(c.personal)+" ₽ — сразу, до старта работ");
 }
 $("#cfgTariffs").addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(b)selectTariff(b.dataset.t);});
 $("#pMinus").addEventListener("click",()=>{CFG.points=clamp(CFG.points-1,1,100);renderCfg();});
 $("#pPlus").addEventListener("click",()=>{CFG.points=clamp(CFG.points+1,1,100);renderCfg();});
 $("#cfgAddons").addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;const id=b.dataset.a;
-  CFG.addons.includes(id)?CFG.addons=CFG.addons.filter(x=>x!==id):CFG.addons.push(id);renderCfg();});
+CFG.addons.includes(id)?CFG.addons=CFG.addons.filter(x=>x!==id):CFG.addons.push(id);renderCfg();});
 $("#cfgModules").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b||b.disabled)return;const id=b.dataset.m;
-  CFG.modules.includes(id)?CFG.modules=CFG.modules.filter(x=>x!==id):CFG.modules.push(id);renderCfg();});
+CFG.modules.includes(id)?CFG.modules=CFG.modules.filter(x=>x!==id):CFG.modules.push(id);renderCfg();});
 let leadText="";
 function bad(id,v){$("#f-"+id).classList.toggle("bad",v);return !v;}
 $("#send").addEventListener("click",()=>{
-  const n=$("#iName").value.trim(),ct=$("#iContact").value.trim(),cf=$("#iCafe").value.trim(),ad=$("#iAddr").value.trim(),ms=$("#iMsg").value.trim();
-  let ok=true;ok=bad("name",n.length<2)&&ok;ok=bad("contact",ct.length<5)&&ok;ok=bad("cafe",cf.length<2)&&ok;
-  if(!ok){toast("Заполните имя, контакт и название заведения");return;}
-  const c=cfgCalc();
-  leadText="Заявка Meelda\n\nИмя: "+n+"\nКонтакт: "+ct+"\nЗаведение: "+cf+(ad?"\nАдрес: "+ad:"")+
-   "\n\nТариф: "+c.t.name+"\nТочек: "+CFG.points+
-   (CFG.addons.length?"\nДопы: "+CFG.addons.map(id=>ADDONS.find(a=>a.id===id).name).join(", "):"")+
-   (c.buy?"\nВыкуп активов: да":"")+(c.cus?"\nПерсональная разработка: да":"")+
-   (c.individual?"\n\nРасчёт: индивидуально, отдельный договор на каждую точку":
-     "\n\nПодписка: "+fmt(c.base)+" ₽/мес\nПерсональный платёж: "+fmt(c.personal)+" ₽ сразу")+
-   (ms?"\n\nКомментарий: "+ms:"");
-  $("#sent").classList.add("on");$("#sendWrap").style.display="none";
-  if(navigator.clipboard)navigator.clipboard.writeText(leadText).then(()=>{
-    $("#sentText").textContent="Текст заявки скопирован. Откройте чат и вставьте — ответим в течение дня.";
-  }).catch(()=>{$("#sentText").textContent="Скопируйте текст кнопкой ниже и отправьте в Telegram — ответим в течение дня.";});
-  toast("Заявка собрана");
+const n=$("#iName").value.trim(),ct=$("#iContact").value.trim(),cf=$("#iCafe").value.trim(),ad=$("#iAddr").value.trim(),ms=$("#iMsg").value.trim();
+let ok=true;ok=bad("name",n.length<2)&&ok;ok=bad("contact",ct.length<5)&&ok;ok=bad("cafe",cf.length<2)&&ok;
+if(!ok){toast("Заполните имя, контакт и название заведения");return;}
+const c=cfgCalc();
+leadText="Заявка Meelda\n\nИмя: "+n+"\nКонтакт: "+ct+"\nЗаведение: "+cf+(ad?"\nАдрес: "+ad:"")+
+"\n\nТариф: "+c.t.name+"\nТочек: "+CFG.points+
+(CFG.addons.length?"\nДопы: "+CFG.addons.map(id=>ADDONS.find(a=>a.id===id).name).join(", "):"")+
+(c.buy?"\nВыкуп активов: да":"")+(c.cus?"\nПерсональная разработка: да":"")+
+(c.individual?"\n\nРасчёт: индивидуально, отдельный договор на каждую точку":
+"\n\nПодписка: "+fmt(c.base)+" ₽/мес\nПерсональный платёж: "+fmt(c.personal)+" ₽ сразу")+
+(ms?"\n\nКомментарий: "+ms:"");
+$("#sent").classList.add("on");$("#sendWrap").style.display="none";
+if(navigator.clipboard)navigator.clipboard.writeText(leadText).then(()=>{
+$("#sentText").textContent="Текст заявки скопирован. Откройте чат и вставьте — ответим в течение дня.";
+}).catch(()=>{$("#sentText").textContent="Скопируйте текст кнопкой ниже и отправьте в Telegram — ответим в течение дня.";});
+toast("Заявка собрана");
 });
 $("#copyAgain").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(leadText);toast("Скопировано");}catch(_){toast("Скопируйте текст вручную");}});
 $("#editAgain").addEventListener("click",()=>{$("#sent").classList.remove("on");$("#sendWrap").style.display="";});
 ["iName","iContact","iCafe"].forEach(id=>$("#"+id).addEventListener("input",e=>e.target.closest(".f").classList.remove("bad")));
-
 function jump(sel){const t=$(sel);if(!t)return;closeMob();
-  window.scrollTo({top:Math.max(0,t.getBoundingClientRect().top+scrollY-(sel==="#banners"?0:74)),behavior:RM?"auto":"smooth"});}
+window.scrollTo({top:Math.max(0,t.getBoundingClientRect().top+scrollY-(sel==="#banners"?0:74)),behavior:RM?"auto":"smooth"});}
 $$("[data-jump]").forEach(a=>a.addEventListener("click",e=>{const h=a.getAttribute("href");if(h&&h[0]==="#"){e.preventDefault();jump(h);}}));
 const mob=$("#mob"),burger=$("#burger");
 function closeMob(){mob.classList.remove("open");burger.setAttribute("aria-expanded","false");document.body.classList.remove("lock");}
 burger.addEventListener("click",()=>{const o=mob.classList.toggle("open");burger.setAttribute("aria-expanded",String(o));document.body.classList.toggle("lock",o);});
 addEventListener("keydown",e=>{if(e.key==="Escape")closeMob();});
 addEventListener("scroll",()=>{const h=document.documentElement.scrollHeight-innerHeight;
-  $("#bar").style.width=(h>0?clamp(scrollY/h,0,1)*100:0)+"%";},{passive:true});
+$("#bar").style.width=(h>0?clamp(scrollY/h,0,1)*100:0)+"%";},{passive:true});
 const secObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting&&en.intersectionRatio>.2)
-  $$("#links a").forEach(l=>l.classList.toggle("on",l.getAttribute("href")==="#"+en.target.id));}),{threshold:[.2,.55]});
+$$("#links a").forEach(l=>l.classList.toggle("on",l.getAttribute("href")==="#"+en.target.id));}),{threshold:[.2,.55]});
 ["about","popular","tariffs","calculator","founder","order"].forEach(id=>{const el=$("#"+id);if(el)secObs.observe(el);});
 let rvObs=null;
 function observeRv(){
-  if(!rvObs)rvObs=new IntersectionObserver(es=>es.forEach((en,i)=>{if(en.isIntersecting){setTimeout(()=>en.target.classList.add("in"),RM?0:Math.min(i*55,220));rvObs.unobserve(en.target);}}),{threshold:.1,rootMargin:"0px 0px -30px 0px"});
-  $$(".rv:not(.in)").forEach(el=>rvObs.observe(el));
+if(!rvObs)rvObs=new IntersectionObserver(es=>es.forEach((en,i)=>{if(en.isIntersecting){setTimeout(()=>en.target.classList.add("in"),RM?0:Math.min(i*55,220));rvObs.unobserve(en.target);}}),{threshold:.1,rootMargin:"0px 0px -30px 0px"});
+$$(".rv:not(.in)").forEach(el=>rvObs.observe(el));
 }
-
 const IN=$("#intro");let iT=null,iF=null,done=true;
 $("#introWord").innerHTML="MEELDA".split("").map((ch,i)=>'<span style="animation-delay:'+(.75+i*.06)+'s">'+ch+'</span>').join("");
 function fin(){if(done)return;done=true;clearTimeout(iT);clearTimeout(iF);IN.classList.add("out");
-  document.body.classList.remove("lock","introing");setTimeout(()=>{IN.hidden=true;IN.classList.remove("out");},760);observeRv();}
+document.body.classList.remove("lock","introing");setTimeout(()=>{IN.hidden=true;IN.classList.remove("out");},760);observeRv();}
 function play(){done=false;IN.hidden=false;IN.classList.remove("out");document.body.classList.add("lock","introing");
-  $$(".intro-tile,.intro-word span,.intro-bar i,.intro-tag",IN).forEach(el=>{el.style.animation="none";void el.offsetWidth;el.style.animation="";});
-  const d=RM?350:2100;iT=setTimeout(fin,d);iF=setTimeout(fin,d+2200);}
+$$(".intro-tile,.intro-word span,.intro-bar i,.intro-tag",IN).forEach(el=>{el.style.animation="none";void el.offsetWidth;el.style.animation="";});
+const d=RM?350:2100;iT=setTimeout(fin,d);iF=setTimeout(fin,d+2200);}
 $("#skip").addEventListener("click",fin);
 IN.addEventListener("click",e=>{if(e.target===IN)fin();});
 addEventListener("keydown",e=>{if(e.key==="Escape"&&!done)fin();});
 $("#replay").addEventListener("click",()=>{scrollTo({top:0});play();});
 $("#replay2").addEventListener("click",e=>{e.preventDefault();scrollTo({top:0});play();});
-
 applyTheme();renderTariffs();syncCalcInputs();calc();renderCfg();observeRv();
 let seen=false;try{seen=sessionStorage.getItem("meelda-intro")==="1";}catch(_){}
 if(!seen){play();try{sessionStorage.setItem("meelda-intro","1");}catch(_){}}
